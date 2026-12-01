@@ -1,0 +1,12 @@
+*.pdf
+*.mp4
+*.mov
+*.mkv
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.env
+*.xlsx
+*.xls
