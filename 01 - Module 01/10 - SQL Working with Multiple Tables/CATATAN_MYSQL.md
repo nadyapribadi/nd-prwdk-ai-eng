@@ -1,7 +1,7 @@
 # Catatan MySQL lokal
 
 | Isian | Nilai |
-|---|---|
+| --- | --- |
 | Host | `127.0.0.1` |
 | Port | `3306` |
 | Username yang dicoba | `root` (pakai akun MySQL lo kalau berbeda) |

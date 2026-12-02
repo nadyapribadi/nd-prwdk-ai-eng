@@ -8,7 +8,7 @@ Di tiap folder, buka notebook mulai dari `a_`. Notebook materi memuat teori, kod
 - **Data mini** adalah data buatan supaya contoh bisa langsung dijalankan. Pakai data asli untuk hasil tugas kelas.
 
 | Sesi | Materi | Soal dalam PDF |
-|---|---|---|
+| --- | --- | --- |
 | 01 | AI, algoritma, dan Python dasar · hlm. 3–38 | Algoritma harian, cuaca, Hanoi, rumus, dan konversi · hlm. 17–18, 39 |
 | 02 | Git lokal, remote, branch, review, merge, dan rebase · hlm. 3–62 | Alur Git dan latihan Python · hlm. 64–65 |
 | 03 | Boolean, percabangan, `for`, `enumerate`, dan `while` · hlm. 3–36 | Empat soal conditional dan loop · hlm. 38 |
